@@ -1,0 +1,33 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Sun Nov 22 21:38:18 2026
+[*]
+[dumpfile] "/home/kritika/riscv_cpu/cpu.vcd"
+[dumpfile_mtime] "Sun Nov 22 21:27:47 2026"
+[dumpfile_size] 48953
+[savefile] "/home/kritika/riscv_cpu/layout.gtkw"
+[timestart] 0
+[size] 1920 973
+[pos] -27 -24
+*-14.900000 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tbcpu.
+[treeopen] tbcpu.ucpu.
+[sst_width] 297
+[signals_width] 142
+[sst_expanded] 1
+[sst_vpaned_height] 507
+@28
+tbcpu.ucpu.clk
+@22
+tbcpu.ucpu.pc[31:0]
+tbcpu.ucpu.ifinstr[31:0]
+tbcpu.ucpu.idinstr[31:0]
+tbcpu.ucpu.exinstr[31:0]
+tbcpu.ucpu.meminstr[31:0]
+tbcpu.ucpu.wbinstr[31:0]
+@28
+tbcpu.ucpu.forwarda[1:0]
+tbcpu.ucpu.forwardb[1:0]
+tbcpu.ucpu.exbranchtaken
+[pattern_trace] 1
+[pattern_trace] 0
